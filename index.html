@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Daily Routine Planner</title>
+  <link rel="stylesheet" href="stryles.css">
+</head>
+<body>
+
+  <header>
+    <h1>🗓️ Daily Routine Planner</h1>
+    <p>Plan your day and stay productive</p>
+  </header>
+
+  <section class="task-input">
+    <input type="text" id="task-name" placeholder="Enter task...">
+    <input type="time" id="task-time">
+    <button onclick="addTask()">Add Task</button>
+  </section>
+
+  <section class="task-list">
+    <h2>My Tasks</h2>
+    <ul id="tasks"></ul>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
